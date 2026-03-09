@@ -41,6 +41,13 @@ We aim to support all features that [LiteLLM python package](https://github.com/
 * Caching ❌
 * Proxy ❌
 
+# Documentation
+
+* [API Reference](/docs/API.md) - Complete API documentation with examples
+* [Provider Guide](/docs/PROVIDERS.md) - Detailed guide for each supported provider
+* [Input Parameters](/docs/input-params.md) - Parameter support matrix across providers
+* [Contributing](/CONTRIBUTING.md) - Guidelines for contributing to the project
+
 ## Supported Providers
 | Provider | Completion | Streaming | Embedding
 | ------------- | ------------- | ------------- | ------------- |
